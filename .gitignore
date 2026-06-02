@@ -1,0 +1,57 @@
+# Dependências
+
+node_modules/
+
+# Logs
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cypress
+
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Relatórios Mochawesome
+
+cypress/reports/
+mochawesome-report/
+mochawesome.json
+
+# Arquivos temporários
+
+*.tmp
+*.temp
+
+# Sistema operacional
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/*
+
+# Variáveis de ambiente
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Cache
+
+.cache/
+.nyc_output/
+
+# Arquivos de cobertura
+
+coverage/
+
+# Arquivos de build
+
+dist/
+build/

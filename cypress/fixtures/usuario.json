@@ -1,0 +1,26 @@
+{
+    "usuarios":[
+        {
+            "user":"standard_user", "senha":"secret_sauce"
+        },
+        {
+            "user":"locked_out_user", "senha":"secret_sauce"
+        },
+        {
+            "user":"", "senha":""
+        },
+        {
+            "user":"problem_user", "senha":"secret_sauce"
+        },
+        {
+            "user":"performance_glitch_user", "senha":"secret_sauce"
+        },
+        {
+            "user":"error_user", "senha":"secret_sauce"
+        },
+        {
+            "user":"visual_user", "senha":"secret_sauce"
+        }
+
+    ]
+}
